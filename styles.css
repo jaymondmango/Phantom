@@ -17,11 +17,16 @@ body {
     font-weight: 600;
 }
 
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
 .title {
     background-color: #f5c690;
     color: #fff;
-    margin-bottom: 1rem;
     margin-top: 5rem;
+    margin-bottom: 0;
     padding: 10rem 1rem 0.25rem 1rem;
     text-align: center;
     font-family: "Inter Tight", sans-serif;
@@ -36,6 +41,43 @@ body {
     color: #fff;
     margin: auto;
     text-align: center;
+    font-family: "Lato", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.25rem;
+    width: 30%;
+}
+
+.sign-up-form {
+    background-color: #ffffff;
+    margin: auto;  
+    padding: 2rem 10rem;
+    font-family: "Lato", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.25rem;
+    width: 30%;
+}
+
+.sign-up-form h1 {
+    background-color: #ffffff;
+    color: deepskyblue;
+    margin: auto;  
+    text-align: center;
+    padding: 2rem 10rem;
+    font-family: "Inter Tight", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 3rem;
+    width: 30%;
+}
+
+.sign-up-form form {
+    background-color: #ffffff;
+    text-align: left;
     font-family: "Lato", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
