@@ -1,14 +1,13 @@
-function valid_password(password) {
-    x = getElementById("password-check");
-    password = document.getElementById("password").value;  
+const user_password = document.getElementById("password");
+const x = document.getElementById("password-check");
+
+function valid_password() {
     if (password.length > 8) {
-        if (/\d/.test(password)) {
-            if (/[!@#$%^&*(),.?":{}|<>]/.test(password)) {
-                x.innerHTML = "Password is valid.";
+        if (/\d/.test(user_password)) {
+            if (/[!@#$%^&*(),.?":{}|<>]/.test(user_password)) {
+                x.textContent = "Password is valid.";
             }
         }
     }
-    x.innerHTML = "Password is invalid. Make sure there is a special character, a number, and that it is longer than 8 characters"
+    x.textContent = "Password is invalid. Make sure there is a special character, a number, and that it is longer than 8 characters";
 }
-
-valid_password(document.getElementById("password").value);

@@ -36,6 +36,20 @@ a {
     font-size: 3rem;
 }
 
+.header1 {
+    background-color: #f5c690;
+    color: #fff;
+    margin-top: 5rem;
+    margin-bottom: 0;
+    padding: 10rem 1rem 0.25rem 1rem;
+    text-align: left;
+    font-family: "Inter Tight", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 2.5rem;
+}
+
 .subtitle {
     background-color: #f5c690;
     color: #fff;
@@ -47,6 +61,19 @@ a {
     font-style: normal;
     font-size: 1.25rem;
     width: 30%;
+}
+
+.description {
+    background-color: #f5c690;
+    color: #fff;
+    margin: auto;
+    text-align: left;
+    font-family: "Lato", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.25rem;
+    width: 50%;
 }
 
 .sign-up-form {
