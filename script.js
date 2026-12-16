@@ -1,8 +1,14 @@
+const user_name = document.getElementById("name");
+let name_text = document.getElementById("name-check");
+
+const user_username = document.getElementById("username");
+let username_text = document.getElementById("username-check");
+
+const user_email = document.getElementById("email");
+let email_text = get.getElementById("email-check");
+
 const user_password = document.getElementById("password");
 let password_text = document.getElementById("password-check");
-
-const user_name = document.getElementById("username");
-let username_text = document.getElementById("username-check");
 
 function valid_password() {
     let password = user_password.value;
@@ -19,7 +25,7 @@ function valid_password() {
 }
 
 function valid_username() {
-    let username = user_name.value;
+    let username = user_username.value;
 
     if (username.length > 3 && username.length < 30) {
         if (/^[a-z0-9_-]+$/.test(username)) {
@@ -30,10 +36,32 @@ function valid_username() {
     }
 }
 
+function valid_name() {
+    let name = user_name.value;
+
+    if (name.length > 1) {
+        name_text.textContent = "Name is valid."
+    } else {
+        name_text.textContent = "Name is invalid."
+    }
+}
+
+function valid_email() {
+    let email = user_email.value
+
+    if (email.length > 1) {
+        email_text.textContent = "Email is valid"
+    } else {
+        email_text.textContent = "Email is invalid"
+    }
+}
+
 const button = document.querySelector("#submit-button");
 
 button.addEventListener("click", (event) => {
     event.preventDefault();
     valid_username();
     valid_password();
+    valid_name();
+    valid_email();
 });
