@@ -86,11 +86,12 @@ a {
     font-style: normal;
     font-size: 1.25rem;
     width: 30%;
+    border-radius: 30px;
 }
 
 .sign-up-form h1 {
     background-color: #ffffff;
-    color: deepskyblue;
+    color: rgb(43, 132, 248);
     margin: auto;  
     text-align: center;
     padding: 2rem 10rem;
@@ -111,4 +112,5 @@ a {
     font-style: normal;
     font-size: 1.25rem;
     width: 30%;
+    color: rgb(43, 132, 248);
 }

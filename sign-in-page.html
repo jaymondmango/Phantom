@@ -3,7 +3,7 @@
 <html>
     <head>
         <link href="styles.css" rel="stylesheet">
-        <link href="script.js">
+        <script src="script.js" defer></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -16,17 +16,22 @@
             <hr>
             <form>
                 <label for="name">Name:</label><br>
-                <input type="text" placeholder="Example: John Doe"></input><br>
+                <input type="text" placeholder="Example: John Doe"><br>
                 <br>
+
                 <label for="username">Username:</label><br>
-                <input type="username" placeholder="Example: john_doe"></input><br>
+                <input type="username" placeholder="Example: john_doe"><br>
                 <br>
+
                 <label for="email">Email:</label><br>
-                <input type="email" placeholder="Example: john.doe@example.com"></input><br>
+                <input type="email" placeholder="Example: john.doe@example.com"><br>
                 <br>
+                
                 <label for="password">Password:</label><br>
-                <input type="password" placeholder="Enter your password" id="password"></input><br>
+                <input type="password" placeholder="Enter your password" id="password"><br>
                 <p id="password-check"></p>
+
+                <button type="submit" onclick="valid_password()" id="submit-button">Submit</button>
             </form>
         </div>
     </body>
