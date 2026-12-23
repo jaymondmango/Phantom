@@ -3,6 +3,7 @@
 <html>
     <head>
         <link href="styles.css" rel="stylesheet">
+        <script src="script.js" defer></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -16,19 +17,19 @@
             <form>
                 <label for="name">Name:</label><br>
                 <input type="text" placeholder="Example: John Doe" id="name"><br>
-                <p id="name-check"></p>
+                <p id="name-check" class="checker"></p>
 
                 <label for="username">Username:</label><br>
                 <input type="username" placeholder="Example: john_doe" id="username"><br>
-                <p id="username-check"></p>
+                <p id="username-check" class="checker"></p>
 
                 <label for="email">Email:</label><br>
                 <input type="email" placeholder="Example: john.doe@example.com" id="email"><br>
-                <p id="email-check"></p>
-                
+                <p id="email-check" class="checker"></p>
+
                 <label for="password">Password:</label><br>
                 <input type="password" placeholder="Enter your password" id="password"><br>
-                <p id="password-check"></p>
+                <p id="password-check" class="checker"></p>
 
                 <button type="button" id="submit-button">Submit</button>
             </form>
