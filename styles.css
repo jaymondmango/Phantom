@@ -1,3 +1,14 @@
+@keyframes img-fadeIn {
+    0% {
+        opacity: 0.2;
+        transform: scale(0.8) translateY(150px);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(-10px);
+    }
+}
+
 .centered-page {
     display: grid;
     place-items: center;
@@ -215,4 +226,67 @@ button:hover {
     justify-content: center;
     box-shadow: 0 0 10px rgba(43, 132, 248, 0.5);
     padding-left: 90px;
+}
+
+img {
+    display: block;
+    position: absolute;
+}
+
+.image-lightbulb {
+    mix-blend-mode: multiply;
+    top: 90px;
+    left: 80px;
+    width: 200px;
+    height: 200px;
+    rotate: 15deg;
+    animation: img-fadeIn 1s ease-in-out forwards;
+}
+
+.image-graduation_cap {
+    mix-blend-mode: multiply;
+    top: 300px;
+    left: 70px;
+    width: 240px;
+    height: 240px;
+    rotate: -15deg;
+    animation: img-fadeIn 1s ease-in-out forwards;
+}
+
+.image-speaker {
+    top: 600px;
+    left: 90px;
+    width: auto;
+    height: 200px;
+    rotate: 10deg;
+    animation: img-fadeIn 1s ease-in-out forwards;
+}
+
+.image-speaker2 {
+    top: 150px;
+    left: 200px;
+    width: auto;
+    height: 250px;
+    rotate: -10deg;
+    animation: img-fadeIn 1s ease-in-out forwards;
+}
+
+.image-pencil {
+    mix-blend-mode: multiply;
+    top: 450px;
+    left: 250px;
+    width: auto;
+    height: 200px;
+    rotate: -35deg;
+    animation: img-fadeIn 1s ease-in-out forwards;
+}
+
+.image-math-symbols {
+    mix-blend-mode: multiply;
+    top: 620px;
+    left: 350px;
+    width: auto;
+    height: 200px;
+    rotate: 5deg;
+    animation: img-fadeIn 1s ease-in-out forwards;
 }

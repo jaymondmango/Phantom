@@ -8,9 +8,14 @@ You can use this just like VS Code on your own computer. Your space is a full Li
 - **Only one space can run at a time.** Stop this one before starting another.
 - **Previewing a website you're building:** run it, then open `/proxy/<port>/` on this space's address, for example `/proxy/3000/` for something running on port 3000.
 
-#### Hackatime
+#### Images
 
-If you added your Hackatime API key in Settings before creating this space, Hackatime is already set up and tracking your time, under this space's name. If you added it later, install the "WakaTime" extension and paste your key when it asks.
+Lightbulb: https://www.dreamstime.com/icon-illustration-lightbulb-wearing-graduation-cap-symbolizing-smart-education-knowledge-academic-achievement-image375957655
+Graduation Cap: https://www.istockphoto.com/illustrations/graduation-cap
+Speaker: https://www.vecteezy.com/free-photos/speaker-at-podium
+Presentation Giver: https://www.istockphoto.com/photos/man-business-presentation
+Pencil: https://www.istockphoto.com/illustrations/cute-pencil-clipart
+Math Symbols: https://www.template.net/edit-online/475171/math-symbols-clipart
 
 #### Already installed
 
