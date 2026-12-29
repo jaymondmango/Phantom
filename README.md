@@ -16,6 +16,10 @@ Speaker: https://www.vecteezy.com/free-photos/speaker-at-podium
 Presentation Giver: https://www.istockphoto.com/photos/man-business-presentation
 Pencil: https://www.istockphoto.com/illustrations/cute-pencil-clipart
 Math Symbols: https://www.template.net/edit-online/475171/math-symbols-clipart
+Markers: https://pngtree.com/so/cartoon-expo-marker
+Child Learning: https://www.dreamstime.com/photos-images/child-desk-school.html
+Child Studying: https://www.magnific.com/free-photos-vectors/child-learning
+Open Book: https://www.magnific.com/free-photos-vectors/open-book-cartoon
 
 #### Already installed
 
