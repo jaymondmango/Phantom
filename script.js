@@ -1,3 +1,4 @@
+// Checker for sign up
 const user_name = document.getElementById("name");
 let name_text = document.getElementById("name-check");
 
@@ -64,10 +65,33 @@ function valid_email() {
 
 const button = document.querySelector("#submit-button");
 
-button.addEventListener("click", (event) => {
+if (button) {
+    button.addEventListener("click", (event) => {
+        event.preventDefault();
+        valid_username();
+        valid_password();
+        valid_name();
+        valid_email();
+});
+}
+
+// Learn More Button
+function scrollToLearnMore() {
+    document.getElementById("learn-more").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// Log In Pop Up
+const openLogIn = document.getElementById("open-log-in");
+const overlay = document.getElementById("overlay");
+
+openLogIn.addEventListener("click", (event) => {
     event.preventDefault();
-    valid_username();
-    valid_password();
-    valid_name();
-    valid_email();
+    overlay.style.display = "flex";
+});
+
+overlay.addEventListener("click", (event) => {
+    event.preventDefault();
+    overlay.style.display = "none";
 });

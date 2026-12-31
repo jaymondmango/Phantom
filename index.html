@@ -12,7 +12,8 @@
     <body>
         <div class="bar">
             <a href="sign-in-page.html">Sign In</a> &emsp;
-            Log In &emsp; About Us
+            <a href="#" id="open-log-in">Log In</a> &emsp;
+            About Us
         </div>
         <div class="title">
             <h1>Lightbulb Services</h1>
@@ -32,14 +33,21 @@
                 It serves as a temporary filler to demonstrate the layout and design of the webpage.
             </p>
             <button type="button" class="sign-up-button" onclick="window.location.href='https://sb-4mq7askuna3b.vercel.run/preview/8082/sign-in-page.html';">Sign Up</button>
-            <button type="button" class="learn-more-button">Learn More</button>
+            <button type="button" class="learn-more-button" onclick="scrollToLearnMore()">Learn More</button>
         </div>
-        <div class="stacked-container">
+        <div class="darkened-overlay" id="overlay">
+            <div class="log-in-page">
+                <p>Placeholder</p>
+            </div>
+        </div>
+        <div class="stacked-container" id="learn-more">
             <p class="header1">
-                Placeholder
+                Learn More
             </p>
-            <p class="description">
+            <p class="description" style="margin-bottom: 300px;">
                 this is a description and some cool placeholder text that will be replaced with actual content later on.
+                It serves as a temporary filler to demonstrate the layout and design of the webpage. this is a description
+                and some cool placeholder text that will be replaced with actual content later on.
                 It serves as a temporary filler to demonstrate the layout and design of the webpage.
             </p>
         </div>
