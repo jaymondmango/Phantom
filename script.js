@@ -93,5 +93,7 @@ openLogIn.addEventListener("click", (event) => {
 
 overlay.addEventListener("click", (event) => {
     event.preventDefault();
-    overlay.style.display = "none";
+    if (event.target === overlay) {
+        overlay.style.display = "none";
+    }
 });

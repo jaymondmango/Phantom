@@ -102,6 +102,15 @@ a {
     width: 50%;
 }
 
+.log-in-form {
+    background-color: #FFFFFF;
+    font-family: "Lato", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 1.25rem;
+    font-style: normal;
+}
+
 .sign-up-form {
     background-color: #ffffff;
     margin: auto;  
@@ -234,6 +243,16 @@ input::placeholder {
     justify-content: center;
     box-shadow: 0 0 10px rgba(43, 132, 248, 0.5);
     padding-left: 90px;
+}
+
+.submit-button.log-in-button:hover {
+    background-color: #1D4ED8;
+    width: 230px;
+    gap: 42px;
+    line-height: normal;
+    justify-content: center;
+    box-shadow: 0 0 10px rgba(43, 143, 248, 0.5);
+    padding-left: 110px;
 }
 
 .sign-up-button {
